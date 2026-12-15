@@ -2,7 +2,7 @@
 	"FileVersion": 3,
 	"EngineAssociation": "5.9",
 	"Category": "Samples",
-	"Description": "",
+	"Description": "AnimGen Lab | Conditional diffusion for character paths in Sequencer",
 	"Plugins": [
 		{
 			"Name": "ModelingToolsEditorMode",
@@ -105,6 +105,31 @@
 		},
 		{
 			"Name": "UAFAnimGen",
+			"Enabled": true
+		},
+		{
+			"Name": "PythonScriptPlugin",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "EditorScriptingUtilities",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "SequencerScripting",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "MovieRenderPipeline",
 			"Enabled": true
 		}
 	],

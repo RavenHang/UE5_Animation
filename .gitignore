@@ -6,3 +6,8 @@
 *.sln
 *.suo
 *.VC.db
+
+.DS_Store
+__pycache__/
+*.py[cod]
+/TrajectoryLab/rerun/
